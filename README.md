@@ -7,6 +7,7 @@ This GitHub profile is a practical archive where I document investigations, scri
 ### Certification
 
 * [Microsoft Certified: Security Operations Analyst Associate](https://learn.microsoft.com/api/credentials/share/en-us/Adam-9090/5FDE1F0A3568109D?sharingId=495E3EF687529DE8)
+* [EC-Council: Certified Ethical Hacker (CEH)](./ECC-CEH-ANSI-Certificate.pdf)
 
 ---
 
